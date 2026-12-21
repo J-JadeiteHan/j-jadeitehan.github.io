@@ -8,6 +8,44 @@
   <link rel="stylesheet" href="assets/style.css">
   <link rel="stylesheet" href="assets/search.css">
   <script src="assets/search.js" defer></script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    a,
+    a:active,
+    a:visited {
+      text-decoration: none;
+      color: inherit;
+    }
+    a:hover {
+      color: inherit;
+      text-decoration: underline;
+    }
+    li {
+      list-style-type: none;
+    }
+      header{
+        position: relative;
+      }
+
+      .lnb>ul {display: flex;
+      justify-content: center;
+      text-align: center;
+      }
+      .lnb li {margin-right: 2px;}
+      .lnb a {display: block;
+      width: 150px; height: 40px; text-align: center; line-height: 40px; background-color: gray;
+      color: white;
+    }
+    .subMenu {height: 200px; display: none; position:absolute; background-color: gray;
+    }
+    .lnb>ul:hover .subMenu {display: block;}
+    .lnb>ul>li:hover>a{ background-color: palegreen;}
+    .subMenu a:hover {background-color: palegreen;}
+  </style>
 </head>
 <body>
   <a href="#main" class="skip">Skip to main content</a>
@@ -48,7 +86,7 @@
         <ul class="subMenu">
           <li><a href="frontcover.html">Front Cover</a></li>
           <li><a href="personalphoto.html">Personal Photos</a></li>
-          <li><a href="furry">For who are "suspicious"</a></li>
+          <li><a href="furry.html">For who are "suspicious"</a></li>
         </ul>
       </li>
     </ul>
