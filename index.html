@@ -18,43 +18,28 @@
     padding: 20px;
     background: palegoldenrod;
     text-align: left;
-  }
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
     }
-    a,
-    a:active,
-    a:visited {
-      text-decoration: none;
-      color: inherit;
-    }
-    a:hover {
-      color: inherit;
-      text-decoration: underline;
-    }
-    li {
-      list-style-type: none;
-    }
-      header{
-        position: relative;
-      }
 
-      .lnb>ul {display: flex;
-      justify-content: center;
-      text-align: center;
-      }
-      .lnb li {margin-right: 2px;}
-      .lnb a {display: block;
-      width: 150px; height: 40px; text-align: center; line-height: 40px; background-color: gray;
-      color: white;
+    .left-banner a {
+    display: block;
+    padding: 8px;
+    color: white;
+    text-decoration: none;
     }
-    .subMenu {height: 200px; display: none; position:absolute; background-color: gray;
+
+    .submenu {
+    display: none;
+    margin: 8px 0 0;
+    padding: 0;
+    list-style: none;
+    background: #555;
     }
-    .lnb>ul:hover .subMenu {display: block;}
-    .lnb>ul>li:hover>a{ background-color: palegreen;}
-    .subMenu a:hover {background-color: palegreen;}
+
+  /* 마우스를 올리거나 키보드로 메뉴에 들어가면 표시 */
+    .left-banner:hover .submenu,
+    .left-banner:focus-within .submenu {
+      display: block;
+    }
   </style>
 </head>
 <body>
